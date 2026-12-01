@@ -1,0 +1,16 @@
+#folder ignore list
+node_modules/
+
+coverage/
+
+dist/
+
+build/
+
+#file ignore list
+.env
+.env.development
+.env.test
+.env.production
+
+.vscode/
