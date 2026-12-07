@@ -1,4 +1,4 @@
-import { logger } from '#src/utils/logger.js'; // match your export style
+import logger from './logger.js';
 import { AppError } from '#src/utils/errors.js';
 import { ENV } from '#src/config/env.js';
 

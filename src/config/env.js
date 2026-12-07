@@ -8,8 +8,8 @@ dotenv.config({ quiet: true });
 
 const schema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
-  PORT: z.coerce.number.int().positive().default(8000),
-  LOG_LEVEL: z.enum('fatal', 'error', 'warn', 'info', 'debug', 'trace').default('info'),
+  PORT: z.coerce.number().int().positive().default(8000),
+  LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace']).default('info'),
   DATABASE_URL: z.url('Please set DATABASE_URL'),
 });
 

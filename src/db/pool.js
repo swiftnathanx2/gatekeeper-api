@@ -1,7 +1,7 @@
 import { ENV } from '#src/config/env.js';
 import pg from 'pg';
 
-const pool = new pg.Pool({
+export const pool = new pg.Pool({
   connectionString: ENV.DATABASE_URL,
 });
 

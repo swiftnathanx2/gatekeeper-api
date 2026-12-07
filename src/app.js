@@ -2,7 +2,7 @@ import express from 'express';
 
 import { healthRouter } from './modules/health/health.routes.js';
 
-import { notFound, errorHandler } from './middleware/errorHandler';
+import { notFound, errorHandler } from './middleware/errorHandler.js';
 
 export const createApp = () => {
   const app = express();

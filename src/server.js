@@ -1,6 +1,6 @@
 import { createApp } from '#src/app.js';
 import { ENV } from '#src/config/env.js';
-import { logger } from '#src/middleware/logger.js';
+import logger from './middleware/logger.js';
 import { pool } from '#src/db/pool.js';
 
 const app = createApp();
